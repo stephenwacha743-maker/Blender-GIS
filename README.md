@@ -1,1 +1,2 @@
 # Blender-GIS
+https://github.com/domlysz/BlenderGIS/blob/master/core/basemaps/mapservice.py?fbclid=IwVERTSAWD22VleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2VyITmiLABvzmsdwVj2A2OqB6LRy3Zla-6Cw4ZmPYmgW84K2sbnA_agm0EP_aem_OxUTg4dSAcBynRcXFy96Fg&sfnsn=wa
